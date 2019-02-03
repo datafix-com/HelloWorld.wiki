@@ -1,2 +1,2 @@
 === Welcome to the datafix-com/HelloWorld wiki! ===
-* ...
+* note the custom Footer
