@@ -1,2 +1,4 @@
 === Welcome to the datafix-com/HelloWorld wiki! ===
-* note the custom Footer
+* note...
+** the custom Footer
+** clone this wiki locally
